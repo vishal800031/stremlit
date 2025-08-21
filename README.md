@@ -37,9 +37,13 @@ A simple Streamlit web application that fetches and displays GitHub user details
    streamlit run app.py
 
 
-**interface of web app**
+# interface of web app
 <img width="1754" height="897" alt="image" src="https://github.com/user-attachments/assets/27d1d5e0-e225-4be2-804d-0febd64dd697" />
 
+Two tabs are available 1.👤 Profile    2.📂 Repositories
 
+<img width="1918" height="917" alt="image" src="https://github.com/user-attachments/assets/d86ca857-f5c0-467b-9aee-0b2eaf9c5077" />
 
+CLick on 📂 Repositories and select a particular Repository to see the details.
+<img width="1919" height="915" alt="image" src="https://github.com/user-attachments/assets/bc50737b-d33a-480c-af8a-704142079fed" />
 
