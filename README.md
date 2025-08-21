@@ -1,6 +1,6 @@
 A simple Streamlit web application that fetches and displays GitHub user details using the GitHub REST API.
 
-**Features**
+# Features
 -> Search GitHub users by username 
 -> Display profile information:
     - Name  
@@ -11,7 +11,7 @@ A simple Streamlit web application that fetches and displays GitHub user details
     - Profile picture with clickable GitHub link 
 -> Interactive and minimal UI built with Streamlit  
 
-**Tech Stack**
+# Tech Stack
 -> Python – Core language  
 -> Streamlit – Frontend web app framework  
 -> Requests – For API calls  
